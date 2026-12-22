@@ -60,17 +60,20 @@ jobs:
       - name: Install heavy dependencies
         if: steps.check_queue.outputs.has_approval == 'true'
         run: |
-          pip install "notebooklm-py[browser]"
-          python -m playwright install chromium 
+          pip install "notebooklm-py[headless]"
 
-      # 4. ONLY restore the Google session if an approval was found
-      - name: Restore NotebookLM Session
+      # 4. ONLY mint a fresh Google session from the long-lived master token
+      #    (secret NOTEBOOKLM_MASTER_TOKEN = contents of master_token.json)
+      - name: Mint NotebookLM Session
         if: steps.check_queue.outputs.has_approval == 'true'
         env:
-          SESSION_JSON: ${{ secrets.NOTEBOOKLM_SESSION }}
+          MASTER_TOKEN_JSON: ${{ secrets.NOTEBOOKLM_MASTER_TOKEN }}
         run: |
-          mkdir -p ~/.notebooklm
-          echo "$SESSION_JSON" > ~/.notebooklm/storage_state.json
+          mkdir -p ~/.notebooklm/profiles/default
+          printf '%s' "$MASTER_TOKEN_JSON" > ~/.notebooklm/profiles/default/master_token.json
+          chmod 600 ~/.notebooklm/profiles/default/master_token.json
+          unset MASTER_TOKEN_JSON
+          notebooklm auth refresh --verify
 
       # 5. ONLY run your actual podcast generation script if an approval was found
       - name: Process Podcast
