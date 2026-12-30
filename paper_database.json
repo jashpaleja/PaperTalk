@@ -112,7 +112,22 @@
         "2612.41437v1",
         "2612.45391v1"
     ],
-    "approved_papers": [],
     "date": "2026-09-08",
-    "daily_count": 0
+    "daily_count": 0,
+    "pending_queue": {
+        "openalex_W4415130767": {
+            "type": "api",
+            "attempts": 0,
+            "last_attempt_date": ""
+        }
+    },
+    "schema_version": 2,
+    "papers": {
+        "openalex_W4415130767": {
+            "job_id": "openalex_W4415130767",
+            "status": "approved",
+            "approved_at": "2026-12-30T21:38:43Z",
+            "last_error": ""
+        }
+    }
 }
