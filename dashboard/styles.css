@@ -1,0 +1,641 @@
+:root {
+  --bg: #ffffff;
+  --bg-subtle: #f7f6f3;
+  --bg-hover: #f1f1ef;
+  --border: #e9e9e7;
+  --border-strong: #d3d1cb;
+  --text: #37352f;
+  --text-muted: #787774;
+  --accent: #2383e2;
+  --accent-hover: #1b6ec2;
+
+  /* Notion status pill colors (Light) */
+  --pill-green-bg: #dbeddb;
+  --pill-green-text: #1c3829;
+  --pill-amber-bg: #fdecc8;
+  --pill-amber-text: #402c1b;
+  --pill-blue-bg: #d3e5ef;
+  --pill-blue-text: #183347;
+  --pill-gray-bg: #e3e2e0;
+  --pill-gray-text: #32302c;
+  --pill-red-bg: #ffe2dd;
+  --pill-red-text: #5d1715;
+}
+
+html[data-theme="dark"] {
+  --bg: #191919;
+  --bg-subtle: #202020;
+  --bg-hover: #2c2c2c;
+  --border: #2f2f2f;
+  --border-strong: #3f3f3f;
+  --text: rgba(255, 255, 255, 0.88);
+  --text-muted: rgba(255, 255, 255, 0.5);
+  --accent: #529cca;
+  --accent-hover: #6ab0db;
+
+  /* Notion status pill colors (Dark) */
+  --pill-green-bg: #243d30;
+  --pill-green-text: #a5d6b7;
+  --pill-amber-bg: #45351f;
+  --pill-amber-text: #f3cc8c;
+  --pill-blue-bg: #1f3649;
+  --pill-blue-text: #9bc7e6;
+  --pill-gray-bg: #323232;
+  --pill-gray-text: #c2c0bc;
+  --pill-red-bg: #4a2422;
+  --pill-red-text: #f2a9a2;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, "Apple Color Emoji", Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+.hidden {
+  display: none !important;
+}
+
+/* Topbar (Notion breadcrumb bar) */
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background: var(--bg);
+  border-bottom: 1px solid var(--border);
+}
+
+.topbar-inner {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 8px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.breadcrumbs {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+  font-size: 0.88rem;
+}
+
+.crumb-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 4px 8px;
+  border-radius: 5px;
+  color: var(--text);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.crumb-link:hover {
+  background: var(--bg-hover);
+}
+
+.crumb-icon {
+  width: 18px;
+  height: 18px;
+  border-radius: 4px;
+}
+
+.crumb-detail {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+}
+
+.crumb-sep {
+  color: var(--text-muted);
+}
+
+#crumb-title {
+  color: var(--text-muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 340px;
+}
+
+.topbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.quota-pill {
+  padding: 3px 10px;
+  border-radius: 5px;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  background: var(--bg-subtle);
+  border: 1px solid var(--border);
+}
+
+.quota-pill strong {
+  color: var(--text);
+}
+
+.local-pill {
+  padding: 3px 10px;
+  border-radius: 5px;
+  font-size: 0.78rem;
+  font-weight: 500;
+  background: var(--pill-green-bg);
+  color: var(--pill-green-text);
+}
+
+.job-banner {
+  padding: 10px 14px;
+  margin-bottom: 16px;
+  border-radius: 6px;
+  font-size: 0.86rem;
+  background: var(--pill-amber-bg);
+  color: var(--pill-amber-text);
+  border: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.job-banner.is-error {
+  background: var(--pill-red-bg);
+  color: var(--pill-red-text);
+}
+
+.row-actions {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.n-btn-approve {
+  background: var(--pill-green-bg);
+  color: var(--pill-green-text);
+  border-color: transparent;
+}
+
+.n-btn-approve:hover {
+  filter: brightness(0.95);
+  background: var(--pill-green-bg);
+}
+
+.n-btn-reject {
+  background: var(--pill-red-bg);
+  color: var(--pill-red-text);
+  border-color: transparent;
+}
+
+.n-btn-reject:hover {
+  filter: brightness(0.95);
+  background: var(--pill-red-bg);
+}
+
+.n-btn-retry {
+  background: var(--pill-amber-bg);
+  color: var(--pill-amber-text);
+  border-color: transparent;
+}
+
+.n-btn-retry:hover {
+  filter: brightness(0.95);
+  background: var(--pill-amber-bg);
+}
+
+.podcast-loader {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 3px 9px;
+  border-radius: 4px;
+  font-size: 0.8rem;
+  font-weight: 500;
+  background: var(--pill-amber-bg);
+  color: var(--pill-amber-text);
+}
+
+.spinner {
+  width: 12px;
+  height: 12px;
+  border: 2px solid currentColor;
+  border-top-color: transparent;
+  border-radius: 50%;
+  animation: spin 0.75s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Notion-style buttons & inputs */
+.n-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 10px;
+  border-radius: 5px;
+  font-size: 0.84rem;
+  font-weight: 500;
+  cursor: pointer;
+  text-decoration: none;
+  border: 1px solid var(--border);
+  background: var(--bg);
+  color: var(--text);
+  transition: background 0.12s ease;
+}
+
+.n-btn:hover {
+  background: var(--bg-hover);
+}
+
+.n-btn-ghost {
+  border-color: transparent;
+  background: transparent;
+}
+
+.n-btn-ghost:hover {
+  background: var(--bg-hover);
+}
+
+.n-btn-primary {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #ffffff;
+}
+
+.n-btn-primary:hover {
+  background: var(--accent-hover);
+}
+
+.n-input,
+.n-select {
+  padding: 5px 10px;
+  border-radius: 5px;
+  border: 1px solid var(--border);
+  background: var(--bg);
+  color: var(--text);
+  font-size: 0.84rem;
+  outline: none;
+}
+
+.n-input:focus,
+.n-select:focus {
+  border-color: var(--accent);
+}
+
+/* Page container */
+.page-wrap {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 28px 24px 64px;
+}
+
+.page-header {
+  margin-bottom: 22px;
+}
+
+.page-title-row {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.page-icon {
+  width: 52px;
+  height: 52px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.page-header h1 {
+  margin: 0 0 4px;
+  font-size: 2rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.page-desc {
+  margin: 0;
+  font-size: 0.92rem;
+  color: var(--text-muted);
+}
+
+/* Database Toolbar */
+.db-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 8px;
+  margin-bottom: 0;
+  flex-wrap: wrap;
+}
+
+.view-tabs {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  flex-wrap: wrap;
+}
+
+.view-tab {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 10px;
+  border: none;
+  border-radius: 5px;
+  background: transparent;
+  color: var(--text-muted);
+  font-size: 0.85rem;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.view-tab:hover {
+  background: var(--bg-hover);
+  color: var(--text);
+}
+
+.view-tab.active {
+  background: var(--bg-hover);
+  color: var(--text);
+  font-weight: 600;
+}
+
+.tab-count {
+  font-size: 0.76rem;
+  color: var(--text-muted);
+  background: var(--bg-subtle);
+  padding: 1px 6px;
+  border-radius: 999px;
+}
+
+.toolbar-right {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.toolbar-right .n-input {
+  width: 210px;
+}
+
+/* Notion Database Table */
+.table-container {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.notion-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.88rem;
+  text-align: left;
+}
+
+.notion-table th {
+  padding: 9px 12px;
+  font-weight: 500;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  border-bottom: 1px solid var(--border);
+  border-right: 1px solid var(--border);
+  white-space: nowrap;
+  user-select: none;
+}
+
+.notion-table th:last-child {
+  border-right: none;
+}
+
+.notion-table td {
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--border);
+  border-right: 1px solid var(--border);
+  vertical-align: middle;
+}
+
+.notion-table td:last-child {
+  border-right: none;
+}
+
+.notion-table tbody tr {
+  cursor: pointer;
+  transition: background 0.1s ease;
+}
+
+.notion-table tbody tr:hover {
+  background: var(--bg-hover);
+}
+
+.col-name { min-width: 260px; }
+.col-source { width: 120px; white-space: nowrap; }
+.col-date { width: 130px; white-space: nowrap; color: var(--text-muted); }
+.col-status { width: 150px; white-space: nowrap; }
+.col-podcast { width: 160px; white-space: nowrap; }
+.col-open { width: 92px; white-space: nowrap; text-align: center; }
+
+.paper-name-cell {
+  font-weight: 500;
+  color: var(--text);
+}
+
+.paper-sub {
+  margin-top: 2px;
+  font-size: 0.78rem;
+  color: var(--text-muted);
+}
+
+/* Notion status pills */
+.n-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-size: 0.78rem;
+  font-weight: 500;
+}
+
+.pill-podcast_ready { background: var(--pill-green-bg); color: var(--pill-green-text); }
+.pill-approved { background: var(--pill-amber-bg); color: var(--pill-amber-text); }
+.pill-pulled { background: var(--pill-blue-bg); color: var(--pill-blue-text); }
+.pill-rejected { background: var(--pill-gray-bg); color: var(--pill-gray-text); }
+.pill-failed { background: var(--pill-red-bg); color: var(--pill-red-text); }
+
+.podcast-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 3px 9px;
+  border-radius: 4px;
+  font-size: 0.8rem;
+  font-weight: 500;
+  text-decoration: none;
+  background: var(--pill-green-bg);
+  color: var(--pill-green-text);
+}
+
+.podcast-link:hover {
+  filter: brightness(0.95);
+}
+
+.muted-dash {
+  color: var(--text-muted);
+}
+
+/* Detail Page (Notion Page Layout) */
+.detail-back {
+  margin-bottom: 16px;
+}
+
+.detail-page {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.detail-page h2 {
+  margin: 0 0 18px;
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+}
+
+.props-table {
+  display: grid;
+  grid-template-columns: 150px 1fr;
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 22px;
+  font-size: 0.88rem;
+}
+
+.prop-row {
+  display: contents;
+}
+
+.prop-key {
+  padding: 8px 12px 8px 0;
+  color: var(--text-muted);
+  border-bottom: 1px solid var(--border);
+}
+
+.prop-val {
+  padding: 8px 0;
+  border-bottom: 1px solid var(--border);
+  word-break: break-word;
+}
+
+.prop-row:last-child .prop-key,
+.prop-row:last-child .prop-val {
+  border-bottom: none;
+}
+
+.detail-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+
+.callout {
+  padding: 16px 18px;
+  border-radius: 6px;
+  background: var(--bg-subtle);
+  border: 1px solid var(--border);
+  margin-bottom: 24px;
+}
+
+.callout h3 {
+  margin: 0 0 8px;
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.callout p {
+  margin: 0;
+  white-space: pre-wrap;
+  font-size: 0.95rem;
+}
+
+.error-callout {
+  padding: 12px 16px;
+  border-radius: 6px;
+  background: var(--pill-red-bg);
+  color: var(--pill-red-text);
+  font-size: 0.86rem;
+  margin-bottom: 20px;
+}
+
+.pdf-section h3 {
+  margin: 0 0 10px;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.pdf-viewer-wrap {
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  overflow: hidden;
+  background: var(--bg-subtle);
+}
+
+.pdf-frame {
+  width: 100%;
+  height: 78vh;
+  min-height: 540px;
+  border: 0;
+  display: block;
+}
+
+.pdf-note {
+  margin: 8px 0 0;
+  font-size: 0.82rem;
+  color: var(--text-muted);
+}
+
+.pdf-note a {
+  color: var(--accent);
+}
+
+.empty-state {
+  padding: 40px 16px;
+  text-align: center;
+  color: var(--text-muted);
+  font-size: 0.92rem;
+  border-bottom: 1px solid var(--border);
+}
+
+@media (max-width: 720px) {
+  .page-wrap {
+    padding: 20px 14px 48px;
+  }
+  .props-table {
+    grid-template-columns: 115px 1fr;
+  }
+  .toolbar-right .n-input {
+    width: 100%;
+  }
+}

@@ -27,28 +27,60 @@ jobs:
         run: |
           pip install arxiv requests pyTelegramBotAPI cloudscraper
           
-      # 2. Peek at the Telegram queue to see if an approval, PDF, or Link is waiting
+      # 2. Peek at Telegram AND pending_queue to see if work is waiting
       - name: Check Telegram Queue
         id: check_queue
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
         run: |
           python -c "
-          import os, telebot
+          import datetime, json, os, telebot
           bot = telebot.TeleBot(os.environ.get('TELEGRAM_BOT_TOKEN'))
           updates = bot.get_updates()
           
           has_work = False
+          has_reject_only = False
           for u in updates:
-              if u.callback_query and u.callback_query.data.startswith('approve_'):
-                  has_work = True
+              if u.callback_query:
+                  data = u.callback_query.data or ''
+                  if data.startswith('approve_'):
+                      has_work = True
+                  elif data.startswith('reject_'):
+                      has_reject_only = True
               elif u.message:
                   if u.message.document and u.message.document.mime_type == 'application/pdf':
                       has_work = True
-                  elif u.message.text and u.message.text.startswith('http'):
+                  elif u.message.text and u.message.text.strip().startswith('http'):
                       has_work = True
-                      
+
+          # Also check if paper_database.json already has pending/failed jobs to retry today
+          today_str = str(datetime.date.today())
+          if os.path.exists('paper_database.json'):
+              with open('paper_database.json', 'r', encoding='utf-8') as f:
+                  db = json.load(f)
+              daily_count = db.get('daily_count', 0) if db.get('date') == today_str else 0
+              if daily_count < 3:
+                  for job in db.get('pending_queue', {}).values():
+                      if job.get('last_attempt_date') != today_str:
+                          has_work = True
+                          break
+
+          # If only rejections/ignored updates arrived, record rejections and clear Telegram
           if updates and not has_work:
+              if has_reject_only and os.path.exists('paper_database.json'):
+                  with open('paper_database.json', 'r', encoding='utf-8') as f:
+                      db = json.load(f)
+                  papers = db.setdefault('papers', {})
+                  now_iso = datetime.datetime.now(datetime.timezone.utc).replace(microsecond=0).isoformat().replace('+00:00', 'Z')
+                  for u in updates:
+                      if u.callback_query and (u.callback_query.data or '').startswith('reject_') and u.callback_query.data != 'reject_ignore':
+                          jid = u.callback_query.data.replace('reject_', '', 1)
+                          entry = papers.get(jid, {'job_id': jid})
+                          entry['status'] = 'rejected'
+                          entry['rejected_at'] = now_iso
+                          papers[jid] = entry
+                  with open('paper_database.json', 'w', encoding='utf-8') as f:
+                      json.dump(db, f, indent=4, ensure_ascii=False)
               bot.get_updates(offset=updates[-1].update_id + 1)
               print('Cleared rejected or ignored clicks from the queue.')
               
@@ -85,7 +117,6 @@ jobs:
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-          SEMANTIC_SCHOLAR_API_KEY: ${{ secrets.SEMANTIC_SCHOLAR_API_KEY }}
         run: python process_approvals.py
       
       # # 6. Save the refreshed Google cookies back to GitHub Secrets to keep the session alive
@@ -96,8 +127,9 @@ jobs:
       #   run: |
       #     gh secret set NOTEBOOKLM_SESSION < ~/.notebooklm/storage_state.json
 
-      # Save the updated JSON database back to the repository so the next run remembers the count
+      # Save the updated JSON database back to the repository even if processing failed
       - name: Commit and Push Database
+        if: always()
         env:
           GH_TOKEN: ${{ secrets.GH_PAT }}
         run: |
@@ -105,5 +137,8 @@ jobs:
           git config --global user.email "github-actions[bot]@users.noreply.github.com"
           git add paper_database.json
           
-          # Only commit and push if the file actually changed
-          git diff --quiet && git diff --staged --quiet || (git commit -m "Auto-update paper database queue" && git push "https://${GH_TOKEN}@github.com/${{ github.repository }}.git")
+          if ! git diff --quiet || ! git diff --staged --quiet; then
+            git commit -m "Auto-update paper database queue"
+            git pull --rebase "https://${GH_TOKEN}@github.com/${{ github.repository }}.git" main || true
+            git push "https://${GH_TOKEN}@github.com/${{ github.repository }}.git"
+          fi

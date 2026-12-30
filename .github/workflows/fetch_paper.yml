@@ -22,7 +22,6 @@ jobs:
       - env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-          SEMANTIC_SCHOLAR_API_KEY: ${{ secrets.SEMANTIC_SCHOLAR_API_KEY }}
         run: python fetch_and_notify.py
         
       # Save the updated JSON database back to the repository so the next run remembers the count
@@ -34,5 +33,8 @@ jobs:
           git config --global user.email "github-actions[bot]@users.noreply.github.com"
           git add paper_database.json
           
-          # Only commit and push if the file actually changed
-          git diff --quiet && git diff --staged --quiet || (git commit -m "Auto-update paper database queue" && git push "https://${GH_TOKEN}@github.com/${{ github.repository }}.git")
+          if ! git diff --quiet || ! git diff --staged --quiet; then
+            git commit -m "Auto-update paper database queue"
+            git pull --rebase "https://${GH_TOKEN}@github.com/${{ github.repository }}.git" main || true
+            git push "https://${GH_TOKEN}@github.com/${{ github.repository }}.git"
+          fi

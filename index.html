@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Paper Talk — Research Dashboard</title>
+  <link rel="icon" type="image/png" href="assets/paper_talk_icon.png" />
+  <link rel="stylesheet" href="dashboard/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="breadcrumbs" id="breadcrumbs">
+        <a href="#/" class="crumb-link">
+          <img src="assets/paper_talk_icon.png" alt="" class="crumb-icon" />
+          <span>Paper Talk</span>
+        </a>
+        <span id="crumb-detail" class="crumb-detail hidden">
+          <span class="crumb-sep">/</span>
+          <span id="crumb-title">Paper</span>
+        </span>
+      </div>
+      <div class="topbar-actions">
+        <span class="local-pill hidden" id="local-pill" title="Connected to local launcher">
+          ● Local Mode
+        </span>
+        <span class="quota-pill" id="quota-pill" title="NotebookLM daily generation limit">
+          Today: <strong>0 / 3</strong>
+        </span>
+        <button class="n-btn n-btn-ghost" id="refresh-btn" title="Reload paper_database.json">
+          ↻ Refresh
+        </button>
+        <button class="n-btn n-btn-ghost" id="theme-toggle" title="Toggle light/dark theme" aria-label="Toggle theme">
+          🌙
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="page-wrap">
+    <div id="job-banner" class="job-banner hidden"></div>
+    <!-- Dashboard Table View -->
+    <section id="list-view">
+      <div class="page-header">
+        <div class="page-title-row">
+          <img src="assets/paper_talk_icon.png" alt="Paper Talk" class="page-icon" />
+          <div>
+            <h1>Paper Talk</h1>
+            <p class="page-desc">
+              AI research papers pulled from OpenAlex &amp; ArXiv, reviewed in Telegram, and converted to NotebookLM podcasts.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Notion-style Database Views & Controls -->
+      <div class="db-toolbar">
+        <div class="view-tabs" id="view-tabs">
+          <button class="view-tab active" data-status="all">All <span class="tab-count" id="stat-total">0</span></button>
+          <button class="view-tab" data-status="podcast_ready">Podcast Ready <span class="tab-count" id="stat-ready">0</span></button>
+          <button class="view-tab" data-status="approved">Approved <span class="tab-count" id="stat-queued">0</span></button>
+          <button class="view-tab" data-status="pulled">Pulled <span class="tab-count" id="stat-pulled">0</span></button>
+          <button class="view-tab" data-status="rejected">Rejected <span class="tab-count" id="stat-rejected">0</span></button>
+          <button class="view-tab" data-status="failed">Failed <span class="tab-count" id="stat-failed">0</span></button>
+        </div>
+
+        <div class="toolbar-right">
+          <input
+            type="search"
+            id="search-input"
+            class="n-input"
+            placeholder="Search papers..."
+            autocomplete="off"
+          />
+          <select id="source-filter" class="n-select" aria-label="Filter by source">
+            <option value="all">All Sources</option>
+            <option value="openalex">OpenAlex</option>
+            <option value="arxiv">ArXiv</option>
+            <option value="pdf">PDF Upload</option>
+            <option value="link">Web Link</option>
+          </select>
+          <select id="sort-select" class="n-select" aria-label="Sort papers">
+            <option value="newest">Date Pulled (Newest)</option>
+            <option value="oldest">Date Pulled (Oldest)</option>
+            <option value="title">Paper Name (A–Z)</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="table-container">
+        <table class="notion-table">
+          <thead>
+            <tr>
+              <th class="col-name">Aa Paper Name</th>
+              <th class="col-source">Source</th>
+              <th class="col-date">Date Pulled</th>
+              <th class="col-status">Status</th>
+              <th class="col-date">Date Approved</th>
+              <th class="col-date">Last Status Update</th>
+              <th class="col-podcast">Link to Podcast</th>
+              <th class="col-open">Open</th>
+            </tr>
+          </thead>
+          <tbody id="papers-tbody"></tbody>
+        </table>
+      </div>
+
+      <div id="empty-state" class="empty-state hidden">
+        No papers match your current filters.
+      </div>
+    </section>
+
+    <!-- Notion-style Paper Detail Page -->
+    <section id="detail-view" class="hidden">
+      <div class="detail-back">
+        <a href="#/" class="n-btn n-btn-ghost">← Back to Paper Talk</a>
+      </div>
+      <article class="detail-page" id="detail-content"></article>
+    </section>
+  </main>
+
+  <script src="dashboard/app.js"></script>
+</body>
+</html>

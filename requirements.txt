@@ -1,5 +1,5 @@
 arxiv
 requests
 pyTelegramBotAPI
-notebooklm-py[browser]
 cloudscraper
+notebooklm-py[headless]

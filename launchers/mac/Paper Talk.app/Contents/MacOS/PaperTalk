@@ -1,0 +1,17 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+REPO_ROOT="$(cd "$(dirname "$0")/../../../../.." && pwd)"
+LAUNCHER="$REPO_ROOT/launchers/launch_server.py"
+
+if ! command -v python3 >/dev/null 2>&1; then
+  osascript -e 'display alert "Paper Talk" message "Python 3 is required to run Paper Talk. Please install Python 3." as critical'
+  exit 1
+fi
+
+osascript <<EOF
+tell application "Terminal"
+  activate
+  do script "cd \"$REPO_ROOT\" && python3 \"$LAUNCHER\""
+end tell
+EOF
