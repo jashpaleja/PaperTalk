@@ -477,7 +477,8 @@ body {
 
 .pill-podcast_ready { background: var(--pill-green-bg); color: var(--pill-green-text); }
 .pill-approved { background: var(--pill-amber-bg); color: var(--pill-amber-text); }
-.pill-pulled { background: var(--pill-blue-bg); color: var(--pill-blue-text); }
+.pill-pulled,
+.pill-sent { background: var(--pill-blue-bg); color: var(--pill-blue-text); }
 .pill-rejected { background: var(--pill-gray-bg); color: var(--pill-gray-text); }
 .pill-failed { background: var(--pill-red-bg); color: var(--pill-red-text); }
 

@@ -10,6 +10,7 @@ import telebot
 from telebot.types import InlineKeyboardMarkup, InlineKeyboardButton
 
 from db_utils import (
+    get_sent_ids,
     is_english_text,
     load_db,
     reconstruct_openalex_abstract,
@@ -110,15 +111,82 @@ def fetch_arxiv(sent_papers):
     return None
 
 
+def backfill_missing_metadata(db):
+    """Populate title/authors/venue/abstract/pdf_url for any papers missing metadata."""
+    papers = db.get("papers", {})
+    missing_oa = [e for e in papers.values() if not e.get("title") and e.get("source") == "openalex" and e.get("id")]
+    missing_ax = [e for e in papers.values() if not e.get("title") and e.get("source") == "arxiv" and e.get("id")]
+    changed = False
+
+    if missing_oa:
+        try:
+            ids = "|".join(e["id"] for e in missing_oa[:50])
+            res = requests.get(f"https://api.openalex.org/works?filter=ids.openalex:{ids}&per-page=50", timeout=30)
+            res.raise_for_status()
+            by_id = {w["id"].split("/")[-1]: w for w in res.json().get("results", [])}
+            for entry in missing_oa[:50]:
+                w = by_id.get(entry["id"])
+                if not w:
+                    continue
+                best_oa = w.get("best_oa_location") or {}
+                authors = [a["author"]["display_name"] for a in w.get("authorships", [])[:5] if a.get("author")]
+                venue = "Peer-Reviewed Journal"
+                if w.get("primary_location") and w["primary_location"].get("source"):
+                    venue = w["primary_location"]["source"].get("display_name", venue)
+                upsert_paper(
+                    db,
+                    entry["job_id"],
+                    title=w.get("title"),
+                    authors=", ".join(authors),
+                    venue=venue,
+                    abstract=reconstruct_openalex_abstract(w.get("abstract_inverted_index")),
+                    url=w.get("id"),
+                    pdf_url=best_oa.get("pdf_url") or w.get("open_access", {}).get("oa_url"),
+                    pulled_at=entry.get("pulled_at") or w.get("publication_date"),
+                )
+                changed = True
+        except Exception as e:
+            print(f"OpenAlex backfill skipped: {e}")
+
+    if missing_ax:
+        try:
+            client = arxiv.Client()
+            search = arxiv.Search(id_list=[e["id"] for e in missing_ax[:50]])
+            by_id = {p.get_short_id(): p for p in client.results(search)}
+            for entry in missing_ax[:50]:
+                p = by_id.get(entry["id"])
+                if not p:
+                    continue
+                upsert_paper(
+                    db,
+                    entry["job_id"],
+                    title=p.title,
+                    authors=", ".join(a.name for a in p.authors[:5]),
+                    venue="ArXiv Preprint",
+                    abstract=" ".join((p.summary or "").split()),
+                    url=p.entry_id,
+                    pdf_url=p.pdf_url,
+                    pulled_at=entry.get("pulled_at") or (p.published.strftime("%Y-%m-%d") if p.published else None),
+                )
+                changed = True
+        except Exception as e:
+            print(f"ArXiv backfill skipped: {e}")
+
+    return changed
+
+
 def fetch_and_send():
     db = load_db()
-    sent_papers = set(db["sent_papers"])
+    backfilled = backfill_missing_metadata(db)
+    sent_papers = get_sent_ids(db)
 
     paper_info = fetch_openalex(sent_papers)
     if not paper_info:
         paper_info = fetch_arxiv(sent_papers)
 
     if not paper_info:
+        if backfilled:
+            save_db(db)
         print("No English papers found from any source today. Shutting down!")
         return
 
@@ -144,7 +212,6 @@ def fetch_and_send():
     bot.send_message(CHAT_ID, message_text, reply_markup=markup)
     print(f"Sent {prefix} paper to Telegram.")
 
-    db["sent_papers"].append(paper_id)
     upsert_paper(
         db,
         job_id,
@@ -156,10 +223,8 @@ def fetch_and_send():
         abstract=paper_info.get("abstract", ""),
         url=paper_info["url"],
         pdf_url=paper_info["pdf_url"],
-        status="pulled",
+        status="sent",
         pulled_at=utc_now_iso(),
-        attempts=0,
-        last_error="",
     )
     save_db(db)
 

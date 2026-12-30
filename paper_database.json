@@ -1,122 +1,8 @@
 {
-    "sent_papers": [
-        "W4362515116",
-        "W7131431758",
-        "W7130596601",
-        "W7126093517",
-        "W7125561893",
-        "W7129759239",
-        "W7118577692",
-        "2609.15989v1",
-        "W7125491435",
-        "W7129648353",
-        "W7122774792",
-        "W7118566795",
-        "W7138063471",
-        "W7135409568",
-        "W7124432017",
-        "W7126110932",
-        "W7123341362",
-        "W4406603968",
-        "2609.30266v1",
-        "2609.30264v1",
-        "W2964121744",
-        "2609.35770v1",
-        "2609.38178v1",
-        "2609.40360v1",
-        "W4416053471",
-        "W7203979158",
-        "W7207684146",
-        "W7216405148",
-        "W7215511859",
-        "W7162102778",
-        "W7128996680",
-        "W7220217405",
-        "W7202258809",
-        "W7143920995",
-        "W7147565532",
-        "W7125784195",
-        "W7161011635",
-        "W7153010814",
-        "W7170094742",
-        "W7135406705",
-        "W7204916029",
-        "2610.23854v1",
-        "W7214123495",
-        "2610.28632v1",
-        "2610.30128v1",
-        "2610.31667v1",
-        "2610.31657v1",
-        "2610.31656v1",
-        "2610.32978v1",
-        "2610.35868v1",
-        "W7160036981",
-        "W7159666169",
-        "2610.40649v1",
-        "2610.40647v1",
-        "2610.40643v1",
-        "2610.42147v1",
-        "2611.03647v1",
-        "W7171865586",
-        "2611.06911v1",
-        "2611.08483v1",
-        "2611.08478v1",
-        "W4415343624",
-        "W4415130767",
-        "2611.12872v1",
-        "2611.14519v1",
-        "2611.14518v1",
-        "2611.17323v1",
-        "2611.17316v1",
-        "2611.17313v1",
-        "W7153322891",
-        "2611.21608v1",
-        "2611.23229v1",
-        "2611.24932v1",
-        "2611.26624v1",
-        "2611.26617v1",
-        "2611.26601v1",
-        "2611.27983v1",
-        "2611.31228v1",
-        "W7213192919",
-        "W7235791815",
-        "2611.34942v1",
-        "2611.34934v1",
-        "W7153767800",
-        "2611.37957v1",
-        "W7162892768",
-        "W7213303910",
-        "W7224118221",
-        "W7241635064",
-        "W7211877540",
-        "W7223831726",
-        "W7154601457",
-        "W7224138244",
-        "2612.17347v1",
-        "2612.17336v1",
-        "2612.17333v1",
-        "W7250711304",
-        "2612.24235v1",
-        "2612.25148v1",
-        "2612.27231v1",
-        "2612.29444v1",
-        "2612.29437v1",
-        "2612.29424v1",
-        "2612.31345v1",
-        "2612.35528v1",
-        "2612.37735v1",
-        "2612.39769v1",
-        "2612.41455v1",
-        "2612.41454v1",
-        "2612.41447v1",
-        "2612.41437v1",
-        "2612.45391v1",
-        "2612.47187v1"
-    ],
     "date": "2026-12-30",
     "daily_count": 1,
     "pending_queue": {},
-    "schema_version": 2,
+    "schema_version": 3,
     "papers": {
         "openalex_W4415130767": {
             "job_id": "openalex_W4415130767",
@@ -135,6 +21,841 @@
             "attempts": 1,
             "notebook_url": "https://notebooklm.google.com/notebook/b3674584-b340-40e7-9744-260c56009b3f",
             "completed_at": "2026-12-30T22:27:50Z"
+        },
+        "openalex_W4362515116": {
+            "job_id": "openalex_W4362515116",
+            "id": "W4362515116",
+            "source": "openalex",
+            "status": "sent",
+            "url": "https://openalex.org/W4362515116"
+        },
+        "openalex_W7131431758": {
+            "job_id": "openalex_W7131431758",
+            "id": "W7131431758",
+            "source": "openalex",
+            "status": "sent",
+            "url": "https://openalex.org/W7131431758"
+        },
+        "openalex_W7130596601": {
+            "job_id": "openalex_W7130596601",
+            "id": "W7130596601",
+            "source": "openalex",
+            "status": "sent",
+            "url": "https://openalex.org/W7130596601"
+        },
+        "openalex_W7126093517": {
+            "job_id": "openalex_W7126093517",
+            "id": "W7126093517",
+            "source": "openalex",
+            "status": "sent",
+            "url": "https://openalex.org/W7126093517"
+        },
+        "openalex_W7125561893": {
+            "job_id": "openalex_W7125561893",
+            "id": "W7125561893",
+            "source": "openalex",
+            "status": "sent",
+            "url": "https://openalex.org/W7125561893"
+        },
+        "openalex_W7129759239": {
+            "job_id": "openalex_W7129759239",
+            "id": "W7129759239",
+            "source": "openalex",
+            "status": "sent",
+            "url": "https://openalex.org/W7129759239"
+        },
+        "openalex_W7118577692": {
+            "job_id": "openalex_W7118577692",
+            "id": "W7118577692",
+            "source": "openalex",
+            "status": "sent",
+            "url": "https://openalex.org/W7118577692"
+        },
+        "arxiv_2609.15989v1": {
+            "job_id": "arxiv_2609.15989v1",
+            "id": "2609.15989v1",
+            "source": "arxiv",
+            "status": "sent",
+            "url": "https://arxiv.org/abs/2609.15989v1",
+            "pdf_url": "https://arxiv.org/pdf/2609.15989v1.pdf"
+        },
+        "openalex_W7125491435": {
+            "job_id": "openalex_W7125491435",
+            "id": "W7125491435",
+            "source": "openalex",
+            "status": "sent",
+            "url": "https://openalex.org/W7125491435"
+        },
+        "openalex_W7129648353": {
+            "job_id": "openalex_W7129648353",
+            "id": "W7129648353",
+            "source": "openalex",
+            "status": "sent",
+            "url": "https://openalex.org/W7129648353"
+        },
+        "openalex_W7122774792": {
+            "job_id": "openalex_W7122774792",
+            "id": "W7122774792",
+            "source": "openalex",
+            "status": "sent",
+            "url": "https://openalex.org/W7122774792"
+        },
+        "openalex_W7118566795": {
+            "job_id": "openalex_W7118566795",
+            "id": "W7118566795",
+            "source": "openalex",
+            "status": "sent",
+            "url": "https://openalex.org/W7118566795"
+        },
+        "openalex_W7138063471": {
+            "job_id": "openalex_W7138063471",
+            "id": "W7138063471",
+            "source": "openalex",
+            "status": "sent",
+            "url": "https://openalex.org/W7138063471"
+        },
+        "openalex_W7135409568": {
+            "job_id": "openalex_W7135409568",
+            "id": "W7135409568",
+            "source": "openalex",
+            "status": "sent",
+            "url": "https://openalex.org/W7135409568"
+        },
+        "openalex_W7124432017": {
+            "job_id": "openalex_W7124432017",
+            "id": "W7124432017",
+            "source": "openalex",
+            "status": "sent",
+            "url": "https://openalex.org/W7124432017"
+        },
+        "openalex_W7126110932": {
+            "job_id": "openalex_W7126110932",
+            "id": "W7126110932",
+            "source": "openalex",
+            "status": "sent",
+            "url": "https://openalex.org/W7126110932"
+        },
+        "openalex_W7123341362": {
+            "job_id": "openalex_W7123341362",
+            "id": "W7123341362",
+            "source": "openalex",
+            "status": "sent",
+            "url": "https://openalex.org/W7123341362"
+        },
+        "openalex_W4406603968": {
+            "job_id": "openalex_W4406603968",
+            "id": "W4406603968",
+            "source": "openalex",
+            "status": "sent",
+            "url": "https://openalex.org/W4406603968"
+        },
+        "arxiv_2609.30266v1": {
+            "job_id": "arxiv_2609.30266v1",
+            "id": "2609.30266v1",
+            "source": "arxiv",
+            "status": "sent",
+            "url": "https://arxiv.org/abs/2609.30266v1",
+            "pdf_url": "https://arxiv.org/pdf/2609.30266v1.pdf"
+        },
+        "arxiv_2609.30264v1": {
+            "job_id": "arxiv_2609.30264v1",
+            "id": "2609.30264v1",
+            "source": "arxiv",
+            "status": "sent",
+            "url": "https://arxiv.org/abs/2609.30264v1",
+            "pdf_url": "https://arxiv.org/pdf/2609.30264v1.pdf"
+        },
+        "openalex_W2964121744": {
+            "job_id": "openalex_W2964121744",
+            "id": "W2964121744",
+            "source": "openalex",
+            "status": "sent",
+            "url": "https://openalex.org/W2964121744"
+        },
+        "arxiv_2609.35770v1": {
+            "job_id": "arxiv_2609.35770v1",
+            "id": "2609.35770v1",
+            "source": "arxiv",
+            "status": "sent",
+            "url": "https://arxiv.org/abs/2609.35770v1",
+            "pdf_url": "https://arxiv.org/pdf/2609.35770v1.pdf"
+        },
+        "arxiv_2609.38178v1": {
+            "job_id": "arxiv_2609.38178v1",
+            "id": "2609.38178v1",
+            "source": "arxiv",
+            "status": "sent",
+            "url": "https://arxiv.org/abs/2609.38178v1",
+            "pdf_url": "https://arxiv.org/pdf/2609.38178v1.pdf"
+        },
+        "arxiv_2609.40360v1": {
+            "job_id": "arxiv_2609.40360v1",
+            "id": "2609.40360v1",
+            "source": "arxiv",
+            "status": "sent",
+            "url": "https://arxiv.org/abs/2609.40360v1",
+            "pdf_url": "https://arxiv.org/pdf/2609.40360v1.pdf"
+        },
+        "openalex_W4416053471": {
+            "job_id": "openalex_W4416053471",
+            "id": "W4416053471",
+            "source": "openalex",
+            "status": "sent",
+            "url": "https://openalex.org/W4416053471"
+        },
+        "openalex_W7203979158": {
+            "job_id": "openalex_W7203979158",
+            "id": "W7203979158",
+            "source": "openalex",
+            "status": "sent",
+            "url": "https://openalex.org/W7203979158"
+        },
+        "openalex_W7207684146": {
+            "job_id": "openalex_W7207684146",
+            "id": "W7207684146",
+            "source": "openalex",
+            "status": "sent",
+            "url": "https://openalex.org/W7207684146"
+        },
+        "openalex_W7216405148": {
+            "job_id": "openalex_W7216405148",
+            "id": "W7216405148",
+            "source": "openalex",
+            "status": "sent",
+            "url": "https://openalex.org/W7216405148"
+        },
+        "openalex_W7215511859": {
+            "job_id": "openalex_W7215511859",
+            "id": "W7215511859",
+            "source": "openalex",
+            "status": "sent",
+            "url": "https://openalex.org/W7215511859"
+        },
+        "openalex_W7162102778": {
+            "job_id": "openalex_W7162102778",
+            "id": "W7162102778",
+            "source": "openalex",
+            "status": "sent",
+            "url": "https://openalex.org/W7162102778"
+        },
+        "openalex_W7128996680": {
+            "job_id": "openalex_W7128996680",
+            "id": "W7128996680",
+            "source": "openalex",
+            "status": "sent",
+            "url": "https://openalex.org/W7128996680"
+        },
+        "openalex_W7220217405": {
+            "job_id": "openalex_W7220217405",
+            "id": "W7220217405",
+            "source": "openalex",
+            "status": "sent",
+            "url": "https://openalex.org/W7220217405"
+        },
+        "openalex_W7202258809": {
+            "job_id": "openalex_W7202258809",
+            "id": "W7202258809",
+            "source": "openalex",
+            "status": "sent",
+            "url": "https://openalex.org/W7202258809"
+        },
+        "openalex_W7143920995": {
+            "job_id": "openalex_W7143920995",
+            "id": "W7143920995",
+            "source": "openalex",
+            "status": "sent",
+            "url": "https://openalex.org/W7143920995"
+        },
+        "openalex_W7147565532": {
+            "job_id": "openalex_W7147565532",
+            "id": "W7147565532",
+            "source": "openalex",
+            "status": "sent",
+            "url": "https://openalex.org/W7147565532"
+        },
+        "openalex_W7125784195": {
+            "job_id": "openalex_W7125784195",
+            "id": "W7125784195",
+            "source": "openalex",
+            "status": "sent",
+            "url": "https://openalex.org/W7125784195"
+        },
+        "openalex_W7161011635": {
+            "job_id": "openalex_W7161011635",
+            "id": "W7161011635",
+            "source": "openalex",
+            "status": "sent",
+            "url": "https://openalex.org/W7161011635"
+        },
+        "openalex_W7153010814": {
+            "job_id": "openalex_W7153010814",
+            "id": "W7153010814",
+            "source": "openalex",
+            "status": "sent",
+            "url": "https://openalex.org/W7153010814"
+        },
+        "openalex_W7170094742": {
+            "job_id": "openalex_W7170094742",
+            "id": "W7170094742",
+            "source": "openalex",
+            "status": "sent",
+            "url": "https://openalex.org/W7170094742"
+        },
+        "openalex_W7135406705": {
+            "job_id": "openalex_W7135406705",
+            "id": "W7135406705",
+            "source": "openalex",
+            "status": "sent",
+            "url": "https://openalex.org/W7135406705"
+        },
+        "openalex_W7204916029": {
+            "job_id": "openalex_W7204916029",
+            "id": "W7204916029",
+            "source": "openalex",
+            "status": "sent",
+            "url": "https://openalex.org/W7204916029"
+        },
+        "arxiv_2610.23854v1": {
+            "job_id": "arxiv_2610.23854v1",
+            "id": "2610.23854v1",
+            "source": "arxiv",
+            "status": "sent",
+            "url": "https://arxiv.org/abs/2610.23854v1",
+            "pdf_url": "https://arxiv.org/pdf/2610.23854v1.pdf"
+        },
+        "openalex_W7214123495": {
+            "job_id": "openalex_W7214123495",
+            "id": "W7214123495",
+            "source": "openalex",
+            "status": "sent",
+            "url": "https://openalex.org/W7214123495"
+        },
+        "arxiv_2610.28632v1": {
+            "job_id": "arxiv_2610.28632v1",
+            "id": "2610.28632v1",
+            "source": "arxiv",
+            "status": "sent",
+            "url": "https://arxiv.org/abs/2610.28632v1",
+            "pdf_url": "https://arxiv.org/pdf/2610.28632v1.pdf"
+        },
+        "arxiv_2610.30128v1": {
+            "job_id": "arxiv_2610.30128v1",
+            "id": "2610.30128v1",
+            "source": "arxiv",
+            "status": "sent",
+            "url": "https://arxiv.org/abs/2610.30128v1",
+            "pdf_url": "https://arxiv.org/pdf/2610.30128v1.pdf"
+        },
+        "arxiv_2610.31667v1": {
+            "job_id": "arxiv_2610.31667v1",
+            "id": "2610.31667v1",
+            "source": "arxiv",
+            "status": "sent",
+            "url": "https://arxiv.org/abs/2610.31667v1",
+            "pdf_url": "https://arxiv.org/pdf/2610.31667v1.pdf"
+        },
+        "arxiv_2610.31657v1": {
+            "job_id": "arxiv_2610.31657v1",
+            "id": "2610.31657v1",
+            "source": "arxiv",
+            "status": "sent",
+            "url": "https://arxiv.org/abs/2610.31657v1",
+            "pdf_url": "https://arxiv.org/pdf/2610.31657v1.pdf"
+        },
+        "arxiv_2610.31656v1": {
+            "job_id": "arxiv_2610.31656v1",
+            "id": "2610.31656v1",
+            "source": "arxiv",
+            "status": "sent",
+            "url": "https://arxiv.org/abs/2610.31656v1",
+            "pdf_url": "https://arxiv.org/pdf/2610.31656v1.pdf"
+        },
+        "arxiv_2610.32978v1": {
+            "job_id": "arxiv_2610.32978v1",
+            "id": "2610.32978v1",
+            "source": "arxiv",
+            "status": "sent",
+            "url": "https://arxiv.org/abs/2610.32978v1",
+            "pdf_url": "https://arxiv.org/pdf/2610.32978v1.pdf"
+        },
+        "arxiv_2610.35868v1": {
+            "job_id": "arxiv_2610.35868v1",
+            "id": "2610.35868v1",
+            "source": "arxiv",
+            "status": "sent",
+            "url": "https://arxiv.org/abs/2610.35868v1",
+            "pdf_url": "https://arxiv.org/pdf/2610.35868v1.pdf"
+        },
+        "openalex_W7160036981": {
+            "job_id": "openalex_W7160036981",
+            "id": "W7160036981",
+            "source": "openalex",
+            "status": "sent",
+            "url": "https://openalex.org/W7160036981"
+        },
+        "openalex_W7159666169": {
+            "job_id": "openalex_W7159666169",
+            "id": "W7159666169",
+            "source": "openalex",
+            "status": "sent",
+            "url": "https://openalex.org/W7159666169"
+        },
+        "arxiv_2610.40649v1": {
+            "job_id": "arxiv_2610.40649v1",
+            "id": "2610.40649v1",
+            "source": "arxiv",
+            "status": "sent",
+            "url": "https://arxiv.org/abs/2610.40649v1",
+            "pdf_url": "https://arxiv.org/pdf/2610.40649v1.pdf"
+        },
+        "arxiv_2610.40647v1": {
+            "job_id": "arxiv_2610.40647v1",
+            "id": "2610.40647v1",
+            "source": "arxiv",
+            "status": "sent",
+            "url": "https://arxiv.org/abs/2610.40647v1",
+            "pdf_url": "https://arxiv.org/pdf/2610.40647v1.pdf"
+        },
+        "arxiv_2610.40643v1": {
+            "job_id": "arxiv_2610.40643v1",
+            "id": "2610.40643v1",
+            "source": "arxiv",
+            "status": "sent",
+            "url": "https://arxiv.org/abs/2610.40643v1",
+            "pdf_url": "https://arxiv.org/pdf/2610.40643v1.pdf"
+        },
+        "arxiv_2610.42147v1": {
+            "job_id": "arxiv_2610.42147v1",
+            "id": "2610.42147v1",
+            "source": "arxiv",
+            "status": "sent",
+            "url": "https://arxiv.org/abs/2610.42147v1",
+            "pdf_url": "https://arxiv.org/pdf/2610.42147v1.pdf"
+        },
+        "arxiv_2611.03647v1": {
+            "job_id": "arxiv_2611.03647v1",
+            "id": "2611.03647v1",
+            "source": "arxiv",
+            "status": "sent",
+            "url": "https://arxiv.org/abs/2611.03647v1",
+            "pdf_url": "https://arxiv.org/pdf/2611.03647v1.pdf"
+        },
+        "openalex_W7171865586": {
+            "job_id": "openalex_W7171865586",
+            "id": "W7171865586",
+            "source": "openalex",
+            "status": "sent",
+            "url": "https://openalex.org/W7171865586"
+        },
+        "arxiv_2611.06911v1": {
+            "job_id": "arxiv_2611.06911v1",
+            "id": "2611.06911v1",
+            "source": "arxiv",
+            "status": "sent",
+            "url": "https://arxiv.org/abs/2611.06911v1",
+            "pdf_url": "https://arxiv.org/pdf/2611.06911v1.pdf"
+        },
+        "arxiv_2611.08483v1": {
+            "job_id": "arxiv_2611.08483v1",
+            "id": "2611.08483v1",
+            "source": "arxiv",
+            "status": "sent",
+            "url": "https://arxiv.org/abs/2611.08483v1",
+            "pdf_url": "https://arxiv.org/pdf/2611.08483v1.pdf"
+        },
+        "arxiv_2611.08478v1": {
+            "job_id": "arxiv_2611.08478v1",
+            "id": "2611.08478v1",
+            "source": "arxiv",
+            "status": "sent",
+            "url": "https://arxiv.org/abs/2611.08478v1",
+            "pdf_url": "https://arxiv.org/pdf/2611.08478v1.pdf"
+        },
+        "openalex_W4415343624": {
+            "job_id": "openalex_W4415343624",
+            "id": "W4415343624",
+            "source": "openalex",
+            "status": "sent",
+            "url": "https://openalex.org/W4415343624"
+        },
+        "arxiv_2611.12872v1": {
+            "job_id": "arxiv_2611.12872v1",
+            "id": "2611.12872v1",
+            "source": "arxiv",
+            "status": "sent",
+            "url": "https://arxiv.org/abs/2611.12872v1",
+            "pdf_url": "https://arxiv.org/pdf/2611.12872v1.pdf"
+        },
+        "arxiv_2611.14519v1": {
+            "job_id": "arxiv_2611.14519v1",
+            "id": "2611.14519v1",
+            "source": "arxiv",
+            "status": "sent",
+            "url": "https://arxiv.org/abs/2611.14519v1",
+            "pdf_url": "https://arxiv.org/pdf/2611.14519v1.pdf"
+        },
+        "arxiv_2611.14518v1": {
+            "job_id": "arxiv_2611.14518v1",
+            "id": "2611.14518v1",
+            "source": "arxiv",
+            "status": "sent",
+            "url": "https://arxiv.org/abs/2611.14518v1",
+            "pdf_url": "https://arxiv.org/pdf/2611.14518v1.pdf"
+        },
+        "arxiv_2611.17323v1": {
+            "job_id": "arxiv_2611.17323v1",
+            "id": "2611.17323v1",
+            "source": "arxiv",
+            "status": "sent",
+            "url": "https://arxiv.org/abs/2611.17323v1",
+            "pdf_url": "https://arxiv.org/pdf/2611.17323v1.pdf"
+        },
+        "arxiv_2611.17316v1": {
+            "job_id": "arxiv_2611.17316v1",
+            "id": "2611.17316v1",
+            "source": "arxiv",
+            "status": "sent",
+            "url": "https://arxiv.org/abs/2611.17316v1",
+            "pdf_url": "https://arxiv.org/pdf/2611.17316v1.pdf"
+        },
+        "arxiv_2611.17313v1": {
+            "job_id": "arxiv_2611.17313v1",
+            "id": "2611.17313v1",
+            "source": "arxiv",
+            "status": "sent",
+            "url": "https://arxiv.org/abs/2611.17313v1",
+            "pdf_url": "https://arxiv.org/pdf/2611.17313v1.pdf"
+        },
+        "openalex_W7153322891": {
+            "job_id": "openalex_W7153322891",
+            "id": "W7153322891",
+            "source": "openalex",
+            "status": "sent",
+            "url": "https://openalex.org/W7153322891"
+        },
+        "arxiv_2611.21608v1": {
+            "job_id": "arxiv_2611.21608v1",
+            "id": "2611.21608v1",
+            "source": "arxiv",
+            "status": "sent",
+            "url": "https://arxiv.org/abs/2611.21608v1",
+            "pdf_url": "https://arxiv.org/pdf/2611.21608v1.pdf"
+        },
+        "arxiv_2611.23229v1": {
+            "job_id": "arxiv_2611.23229v1",
+            "id": "2611.23229v1",
+            "source": "arxiv",
+            "status": "sent",
+            "url": "https://arxiv.org/abs/2611.23229v1",
+            "pdf_url": "https://arxiv.org/pdf/2611.23229v1.pdf"
+        },
+        "arxiv_2611.24932v1": {
+            "job_id": "arxiv_2611.24932v1",
+            "id": "2611.24932v1",
+            "source": "arxiv",
+            "status": "sent",
+            "url": "https://arxiv.org/abs/2611.24932v1",
+            "pdf_url": "https://arxiv.org/pdf/2611.24932v1.pdf"
+        },
+        "arxiv_2611.26624v1": {
+            "job_id": "arxiv_2611.26624v1",
+            "id": "2611.26624v1",
+            "source": "arxiv",
+            "status": "sent",
+            "url": "https://arxiv.org/abs/2611.26624v1",
+            "pdf_url": "https://arxiv.org/pdf/2611.26624v1.pdf"
+        },
+        "arxiv_2611.26617v1": {
+            "job_id": "arxiv_2611.26617v1",
+            "id": "2611.26617v1",
+            "source": "arxiv",
+            "status": "sent",
+            "url": "https://arxiv.org/abs/2611.26617v1",
+            "pdf_url": "https://arxiv.org/pdf/2611.26617v1.pdf"
+        },
+        "arxiv_2611.26601v1": {
+            "job_id": "arxiv_2611.26601v1",
+            "id": "2611.26601v1",
+            "source": "arxiv",
+            "status": "sent",
+            "url": "https://arxiv.org/abs/2611.26601v1",
+            "pdf_url": "https://arxiv.org/pdf/2611.26601v1.pdf"
+        },
+        "arxiv_2611.27983v1": {
+            "job_id": "arxiv_2611.27983v1",
+            "id": "2611.27983v1",
+            "source": "arxiv",
+            "status": "sent",
+            "url": "https://arxiv.org/abs/2611.27983v1",
+            "pdf_url": "https://arxiv.org/pdf/2611.27983v1.pdf"
+        },
+        "arxiv_2611.31228v1": {
+            "job_id": "arxiv_2611.31228v1",
+            "id": "2611.31228v1",
+            "source": "arxiv",
+            "status": "sent",
+            "url": "https://arxiv.org/abs/2611.31228v1",
+            "pdf_url": "https://arxiv.org/pdf/2611.31228v1.pdf"
+        },
+        "openalex_W7213192919": {
+            "job_id": "openalex_W7213192919",
+            "id": "W7213192919",
+            "source": "openalex",
+            "status": "sent",
+            "url": "https://openalex.org/W7213192919"
+        },
+        "openalex_W7235791815": {
+            "job_id": "openalex_W7235791815",
+            "id": "W7235791815",
+            "source": "openalex",
+            "status": "sent",
+            "url": "https://openalex.org/W7235791815"
+        },
+        "arxiv_2611.34942v1": {
+            "job_id": "arxiv_2611.34942v1",
+            "id": "2611.34942v1",
+            "source": "arxiv",
+            "status": "sent",
+            "url": "https://arxiv.org/abs/2611.34942v1",
+            "pdf_url": "https://arxiv.org/pdf/2611.34942v1.pdf"
+        },
+        "arxiv_2611.34934v1": {
+            "job_id": "arxiv_2611.34934v1",
+            "id": "2611.34934v1",
+            "source": "arxiv",
+            "status": "sent",
+            "url": "https://arxiv.org/abs/2611.34934v1",
+            "pdf_url": "https://arxiv.org/pdf/2611.34934v1.pdf"
+        },
+        "openalex_W7153767800": {
+            "job_id": "openalex_W7153767800",
+            "id": "W7153767800",
+            "source": "openalex",
+            "status": "sent",
+            "url": "https://openalex.org/W7153767800"
+        },
+        "arxiv_2611.37957v1": {
+            "job_id": "arxiv_2611.37957v1",
+            "id": "2611.37957v1",
+            "source": "arxiv",
+            "status": "sent",
+            "url": "https://arxiv.org/abs/2611.37957v1",
+            "pdf_url": "https://arxiv.org/pdf/2611.37957v1.pdf"
+        },
+        "openalex_W7162892768": {
+            "job_id": "openalex_W7162892768",
+            "id": "W7162892768",
+            "source": "openalex",
+            "status": "sent",
+            "url": "https://openalex.org/W7162892768"
+        },
+        "openalex_W7213303910": {
+            "job_id": "openalex_W7213303910",
+            "id": "W7213303910",
+            "source": "openalex",
+            "status": "sent",
+            "url": "https://openalex.org/W7213303910"
+        },
+        "openalex_W7224118221": {
+            "job_id": "openalex_W7224118221",
+            "id": "W7224118221",
+            "source": "openalex",
+            "status": "sent",
+            "url": "https://openalex.org/W7224118221"
+        },
+        "openalex_W7241635064": {
+            "job_id": "openalex_W7241635064",
+            "id": "W7241635064",
+            "source": "openalex",
+            "status": "sent",
+            "url": "https://openalex.org/W7241635064"
+        },
+        "openalex_W7211877540": {
+            "job_id": "openalex_W7211877540",
+            "id": "W7211877540",
+            "source": "openalex",
+            "status": "sent",
+            "url": "https://openalex.org/W7211877540"
+        },
+        "openalex_W7223831726": {
+            "job_id": "openalex_W7223831726",
+            "id": "W7223831726",
+            "source": "openalex",
+            "status": "sent",
+            "url": "https://openalex.org/W7223831726"
+        },
+        "openalex_W7154601457": {
+            "job_id": "openalex_W7154601457",
+            "id": "W7154601457",
+            "source": "openalex",
+            "status": "sent",
+            "url": "https://openalex.org/W7154601457"
+        },
+        "openalex_W7224138244": {
+            "job_id": "openalex_W7224138244",
+            "id": "W7224138244",
+            "source": "openalex",
+            "status": "sent",
+            "url": "https://openalex.org/W7224138244"
+        },
+        "arxiv_2612.17347v1": {
+            "job_id": "arxiv_2612.17347v1",
+            "id": "2612.17347v1",
+            "source": "arxiv",
+            "status": "sent",
+            "url": "https://arxiv.org/abs/2612.17347v1",
+            "pdf_url": "https://arxiv.org/pdf/2612.17347v1.pdf"
+        },
+        "arxiv_2612.17336v1": {
+            "job_id": "arxiv_2612.17336v1",
+            "id": "2612.17336v1",
+            "source": "arxiv",
+            "status": "sent",
+            "url": "https://arxiv.org/abs/2612.17336v1",
+            "pdf_url": "https://arxiv.org/pdf/2612.17336v1.pdf"
+        },
+        "arxiv_2612.17333v1": {
+            "job_id": "arxiv_2612.17333v1",
+            "id": "2612.17333v1",
+            "source": "arxiv",
+            "status": "sent",
+            "url": "https://arxiv.org/abs/2612.17333v1",
+            "pdf_url": "https://arxiv.org/pdf/2612.17333v1.pdf"
+        },
+        "openalex_W7250711304": {
+            "job_id": "openalex_W7250711304",
+            "id": "W7250711304",
+            "source": "openalex",
+            "status": "sent",
+            "url": "https://openalex.org/W7250711304"
+        },
+        "arxiv_2612.24235v1": {
+            "job_id": "arxiv_2612.24235v1",
+            "id": "2612.24235v1",
+            "source": "arxiv",
+            "status": "sent",
+            "url": "https://arxiv.org/abs/2612.24235v1",
+            "pdf_url": "https://arxiv.org/pdf/2612.24235v1.pdf"
+        },
+        "arxiv_2612.25148v1": {
+            "job_id": "arxiv_2612.25148v1",
+            "id": "2612.25148v1",
+            "source": "arxiv",
+            "status": "sent",
+            "url": "https://arxiv.org/abs/2612.25148v1",
+            "pdf_url": "https://arxiv.org/pdf/2612.25148v1.pdf"
+        },
+        "arxiv_2612.27231v1": {
+            "job_id": "arxiv_2612.27231v1",
+            "id": "2612.27231v1",
+            "source": "arxiv",
+            "status": "sent",
+            "url": "https://arxiv.org/abs/2612.27231v1",
+            "pdf_url": "https://arxiv.org/pdf/2612.27231v1.pdf"
+        },
+        "arxiv_2612.29444v1": {
+            "job_id": "arxiv_2612.29444v1",
+            "id": "2612.29444v1",
+            "source": "arxiv",
+            "status": "sent",
+            "url": "https://arxiv.org/abs/2612.29444v1",
+            "pdf_url": "https://arxiv.org/pdf/2612.29444v1.pdf"
+        },
+        "arxiv_2612.29437v1": {
+            "job_id": "arxiv_2612.29437v1",
+            "id": "2612.29437v1",
+            "source": "arxiv",
+            "status": "sent",
+            "url": "https://arxiv.org/abs/2612.29437v1",
+            "pdf_url": "https://arxiv.org/pdf/2612.29437v1.pdf"
+        },
+        "arxiv_2612.29424v1": {
+            "job_id": "arxiv_2612.29424v1",
+            "id": "2612.29424v1",
+            "source": "arxiv",
+            "status": "sent",
+            "url": "https://arxiv.org/abs/2612.29424v1",
+            "pdf_url": "https://arxiv.org/pdf/2612.29424v1.pdf"
+        },
+        "arxiv_2612.31345v1": {
+            "job_id": "arxiv_2612.31345v1",
+            "id": "2612.31345v1",
+            "source": "arxiv",
+            "status": "sent",
+            "url": "https://arxiv.org/abs/2612.31345v1",
+            "pdf_url": "https://arxiv.org/pdf/2612.31345v1.pdf"
+        },
+        "arxiv_2612.35528v1": {
+            "job_id": "arxiv_2612.35528v1",
+            "id": "2612.35528v1",
+            "source": "arxiv",
+            "status": "sent",
+            "url": "https://arxiv.org/abs/2612.35528v1",
+            "pdf_url": "https://arxiv.org/pdf/2612.35528v1.pdf"
+        },
+        "arxiv_2612.37735v1": {
+            "job_id": "arxiv_2612.37735v1",
+            "id": "2612.37735v1",
+            "source": "arxiv",
+            "status": "sent",
+            "url": "https://arxiv.org/abs/2612.37735v1",
+            "pdf_url": "https://arxiv.org/pdf/2612.37735v1.pdf"
+        },
+        "arxiv_2612.39769v1": {
+            "job_id": "arxiv_2612.39769v1",
+            "id": "2612.39769v1",
+            "source": "arxiv",
+            "status": "sent",
+            "url": "https://arxiv.org/abs/2612.39769v1",
+            "pdf_url": "https://arxiv.org/pdf/2612.39769v1.pdf"
+        },
+        "arxiv_2612.41455v1": {
+            "job_id": "arxiv_2612.41455v1",
+            "id": "2612.41455v1",
+            "source": "arxiv",
+            "status": "sent",
+            "url": "https://arxiv.org/abs/2612.41455v1",
+            "pdf_url": "https://arxiv.org/pdf/2612.41455v1.pdf"
+        },
+        "arxiv_2612.41454v1": {
+            "job_id": "arxiv_2612.41454v1",
+            "id": "2612.41454v1",
+            "source": "arxiv",
+            "status": "sent",
+            "url": "https://arxiv.org/abs/2612.41454v1",
+            "pdf_url": "https://arxiv.org/pdf/2612.41454v1.pdf"
+        },
+        "arxiv_2612.41447v1": {
+            "job_id": "arxiv_2612.41447v1",
+            "id": "2612.41447v1",
+            "source": "arxiv",
+            "status": "sent",
+            "url": "https://arxiv.org/abs/2612.41447v1",
+            "pdf_url": "https://arxiv.org/pdf/2612.41447v1.pdf"
+        },
+        "arxiv_2612.41437v1": {
+            "job_id": "arxiv_2612.41437v1",
+            "id": "2612.41437v1",
+            "source": "arxiv",
+            "status": "sent",
+            "url": "https://arxiv.org/abs/2612.41437v1",
+            "pdf_url": "https://arxiv.org/pdf/2612.41437v1.pdf"
+        },
+        "arxiv_2612.45391v1": {
+            "job_id": "arxiv_2612.45391v1",
+            "id": "2612.45391v1",
+            "source": "arxiv",
+            "status": "sent",
+            "url": "https://arxiv.org/abs/2612.45391v1",
+            "pdf_url": "https://arxiv.org/pdf/2612.45391v1.pdf"
+        },
+        "arxiv_2612.47187v1": {
+            "job_id": "arxiv_2612.47187v1",
+            "id": "2612.47187v1",
+            "source": "arxiv",
+            "status": "sent",
+            "url": "https://arxiv.org/abs/2612.47187v1",
+            "pdf_url": "https://arxiv.org/pdf/2612.47187v1.pdf"
         }
     }
 }

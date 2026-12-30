@@ -1,7 +1,8 @@
 const STATUS_LABELS = {
   podcast_ready: "Podcast Ready",
   approved: "Approved",
-  pulled: "Pulled",
+  sent: "Sent",
+  pulled: "Sent",
   rejected: "Rejected",
   failed: "Failed",
 };
@@ -79,16 +80,26 @@ function buildPaperList(db) {
 
   for (const [jobId, entry] of Object.entries(richPapers)) {
     const isRunningThis = state.runningJobId === jobId;
-    let status = entry.status || "pulled";
+    let status = entry.status || "sent";
+    if (status === "pulled") status = "sent";
     if (state.isLocal && status === "approved" && !entry.notebook_url && !isRunningThis) {
       status = "failed";
     }
+    const source = entry.source || (jobId.includes("_") ? jobId.split("_", 1)[0] : "openalex");
+    const id = entry.id || (jobId.includes("_") ? jobId.slice(jobId.indexOf("_") + 1) : jobId);
     byJobId.set(jobId, {
       ...entry,
+      id,
+      source,
       job_id: jobId,
+      title: entry.title || (source === "openalex" ? `OpenAlex Paper ${id}` : source === "arxiv" ? `ArXiv Paper ${id}` : jobId),
+      authors: entry.authors || (entry.title ? "" : "Loading metadata..."),
+      venue: entry.venue || (source === "openalex" ? "OpenAlex" : source === "arxiv" ? "ArXiv Preprint" : ""),
+      url: entry.url || (source === "openalex" ? `https://openalex.org/${id}` : source === "arxiv" ? `https://arxiv.org/abs/${id}` : ""),
+      pdf_url: entry.pdf_url || (source === "arxiv" ? `https://arxiv.org/pdf/${id}.pdf` : ""),
       status,
       updated_at: entry.updated_at || entry.completed_at || entry.rejected_at || entry.approved_at || entry.pulled_at || "",
-      is_legacy: false,
+      is_legacy: !entry.title && (source === "openalex" || source === "arxiv"),
     });
   }
 
@@ -192,7 +203,7 @@ function updateStats() {
     total: state.papers.length,
     podcast_ready: 0,
     approved: 0,
-    pulled: 0,
+    sent: 0,
     rejected: 0,
     failed: 0,
   };
@@ -200,7 +211,7 @@ function updateStats() {
   for (const p of state.papers) {
     if (p.status === "podcast_ready") counts.podcast_ready++;
     else if (p.status === "approved") counts.approved++;
-    else if (p.status === "pulled") counts.pulled++;
+    else if (p.status === "sent" || p.status === "pulled") counts.sent++;
     else if (p.status === "rejected") counts.rejected++;
     else if (p.status === "failed") counts.failed++;
   }
@@ -208,7 +219,7 @@ function updateStats() {
   document.getElementById("stat-total").textContent = counts.total;
   document.getElementById("stat-ready").textContent = counts.podcast_ready;
   document.getElementById("stat-queued").textContent = counts.approved;
-  document.getElementById("stat-pulled").textContent = counts.pulled;
+  document.getElementById("stat-sent").textContent = counts.sent;
   document.getElementById("stat-rejected").textContent = counts.rejected;
   document.getElementById("stat-failed").textContent = counts.failed;
 
@@ -280,7 +291,7 @@ function renderTable() {
         if (p.status === "failed") {
           reviewBtns = `<button class="n-btn n-btn-retry" data-action="approve" data-job-id="${escapeHtml(p.job_id)}" onclick="event.stopPropagation()">↻ Retry</button>
                         <button class="n-btn n-btn-reject" data-action="reject" data-job-id="${escapeHtml(p.job_id)}" onclick="event.stopPropagation()">Reject</button>`;
-        } else if (["pulled", "rejected"].includes(p.status)) {
+        } else if (["sent", "pulled", "rejected"].includes(p.status)) {
           reviewBtns = `<button class="n-btn n-btn-approve" data-action="approve" data-job-id="${escapeHtml(p.job_id)}" onclick="event.stopPropagation()">Approve</button>
                         <button class="n-btn n-btn-reject" data-action="reject" data-job-id="${escapeHtml(p.job_id)}" onclick="event.stopPropagation()">Reject</button>`;
         }
@@ -358,7 +369,7 @@ function renderDetail(jobId) {
         `<button class="n-btn n-btn-retry" id="detail-approve">↻ Retry Podcast Generation</button>`,
         `<button class="n-btn n-btn-reject" id="detail-reject">❌ Reject</button>`
       );
-    } else if (["pulled", "rejected"].includes(paper.status)) {
+    } else if (["sent", "pulled", "rejected"].includes(paper.status)) {
       actions.push(
         `<button class="n-btn n-btn-approve" id="detail-approve">✅ Approve &amp; Generate Podcast</button>`,
         `<button class="n-btn n-btn-reject" id="detail-reject">❌ Reject</button>`

@@ -41,9 +41,10 @@ def run_git(args, timeout=20):
 
 def sync_from_github():
     """Pull latest changes from origin/main before serving or updating."""
-    code, out, err = run_git(["pull", "--rebase", "--autostash", "origin", "main"])
+    code, out, err = run_git(["pull", "--rebase", "--autostash", "origin", "main"], timeout=30)
     if code == 0:
         return True, out or "Synced with origin/main."
+    run_git(["rebase", "--abort"])
     return False, err or out or "Could not pull from origin/main."
 
 
@@ -324,6 +325,8 @@ def main():
     print("Syncing latest papers from GitHub (origin/main)...")
     ok, sync_msg = sync_from_github()
     print(f"Sync: {sync_msg}")
+    if not ok:
+        JOB_STATE["last_error"] = f"Startup git sync failed: {sync_msg}"
     reconcile_stale_approvals()
 
     port = find_free_port()
