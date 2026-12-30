@@ -112,7 +112,7 @@
         "2612.41437v1",
         "2612.45391v1"
     ],
-    "date": "2026-09-08",
+    "date": "2026-12-30",
     "daily_count": 0,
     "pending_queue": {
         "openalex_W4415130767": {
@@ -125,9 +125,18 @@
     "papers": {
         "openalex_W4415130767": {
             "job_id": "openalex_W4415130767",
-            "status": "approved",
-            "approved_at": "2026-12-30T21:38:43Z",
-            "last_error": ""
+            "status": "failed",
+            "approved_at": "2026-12-30T22:20:40Z",
+            "last_error": "tify\n    print(message)\n    ~~~~~^^^^^^^^^\n  File \"C:\\Users\\jashp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\encodings\\cp1252.py\", line 19, in encode\n    return codecs.charmap_encode(input,self.errors,encoding_table)[0]\n           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nUnicodeEncodeError: 'charmap' codec can't encode character '\\u274c' in position 0: character maps to <undefined>",
+            "updated_at": "2026-12-30T22:20:44Z",
+            "id": "W4415130767",
+            "source": "openalex",
+            "title": "Natural, Artificial, and Human Intelligences",
+            "authors": "Emmanuel M. Pothos, Dominic Widdows",
+            "venue": "Journal of Intelligence",
+            "abstract": "Human achievement, whether in culture, science, or technology, is unparalleled in the known existence. This achievement is tied to the enormous communities of knowledge, made possible by language. We trace how the principle '᾿Eν ἀρχῇ ἦν ὁ λόγος' (in the beginning was the word) was extended beyond its theological origins and heightened the value of written intelligence throughout Western societies. There lies the challenge regarding modern-age chatbots: they can 'do' language apparently as well as ourselves, and there is a natural question of whether they can be considered intelligent, in the same way as we are or otherwise. Are humans uniquely intelligent? We consider this question in terms of the psychological literature on intelligence, evidence for intelligence in non-human animals, the role of written language in science and technology, progress with artificial intelligence, the history of intelligence testing (for both humans and machines), and the role of embodiment in intelligence. We think that it is increasingly difficult to consider humans uniquely intelligent. There are current limitations in chatbots, e.g., concerning perceptual and social awareness, but much attention is currently devoted to overcoming such limitations.",
+            "url": "https://openalex.org/W4415130767",
+            "pdf_url": "https://doi.org/10.3390/jintelligence14100249"
         }
     }
 }
