@@ -41,14 +41,14 @@ def run_git(args, timeout=20):
 
 def sync_from_github():
     """Pull latest changes from origin/main before serving or updating."""
-    code, out, err = run_git(["pull", "--rebase", "origin", "main"])
+    code, out, err = run_git(["pull", "--rebase", "--autostash", "origin", "main"])
     if code == 0:
         return True, out or "Synced with origin/main."
     return False, err or out or "Could not pull from origin/main."
 
 
 def push_database_to_github(commit_msg):
-    """Commit and push only paper_database.json to origin/main."""
+    """Commit and push only paper_database.json to origin/main, pulling and retrying if push fails."""
     run_git(["add", "paper_database.json"])
     code, _, _ = run_git(["diff", "--cached", "--quiet", "--", "paper_database.json"])
     if code == 0:
@@ -58,10 +58,15 @@ def push_database_to_github(commit_msg):
     if c_code != 0:
         return False, f"Commit failed: {c_err}"
 
-    run_git(["pull", "--rebase", "origin", "main"])
     p_code, _, p_err = run_git(["push", "origin", "main"], timeout=30)
     if p_code != 0:
-        return False, f"Push failed: {p_err}"
+        pull_code, _, pull_err = run_git(["pull", "--rebase", "--autostash", "origin", "main"], timeout=30)
+        if pull_code != 0:
+            return False, f"Pull before retry failed: {pull_err}"
+        p_code, _, p_err = run_git(["push", "origin", "main"], timeout=30)
+        if p_code != 0:
+            return False, f"Push failed after pull: {p_err}"
+
     return True, "Committed and pushed paper_database.json to origin/main."
 
 
