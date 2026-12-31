@@ -1,5 +1,5 @@
 {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "daily_count": 1,
     "pending_queue": {},
     "schema_version": 3,
@@ -1382,7 +1382,7 @@
             "job_id": "arxiv_2612.29437v1",
             "id": "2612.29437v1",
             "source": "arxiv",
-            "status": "sent",
+            "status": "rejected",
             "url": "http://arxiv.org/abs/2612.29437v1",
             "pdf_url": "https://arxiv.org/pdf/2612.29437v1",
             "title": "Joint Discrete Diffusion",
@@ -1390,7 +1390,8 @@
             "venue": "ArXiv Preprint",
             "abstract": "Discrete diffusion language models can generate many tokens in parallel, but typically sample each token independently within a step. Quality breaks down drastically at low step counts, motivating tractable models of the joint token distribution. We introduce joint discrete diffusion (JoDD), which adds a small linear-chain conditional random field (CRF) head to a frozen diffusion backbone to model the joint distribution over missing tokens with exact full-vocabulary normalization, marginalization, and sampling. Two ideas make this work in practice: a low-rank contextual parameterization of the pairwise transitions that adds little overhead, and a reveal-all objective that scores all missing tokens at once. Standard small-reveal ELBO training rarely reveals neighboring tokens together and therefore weakly supervises token dependence; reveal-all training removes this bottleneck and lets a single head work on any denoising budget. Across four frozen backbones (iLLaDA, Dream, MDLM, and Duo), a single $\\sim$100k-parameter head outperforms native decoding in half the steps ($1.9\\times$ throughput) and matched token entropy. From human text-arena evaluations on iLLaDA, reviewers strongly prefer JoDD over both a $1.7\\times$ slower finetuned model and other joint approaches. Finally, a single cross-domain shared head extends these gains to math and code, matching finetuned accuracy roughly $1.2\\times$ faster --- tasks where sampling multiple tokens per step is inherently difficult.",
             "pulled_at": "2026-12-17",
-            "updated_at": "2026-12-17"
+            "updated_at": "2026-12-31T22:42:55Z",
+            "rejected_at": "2026-12-31T22:42:55Z"
         },
         "arxiv_2612.29424v1": {
             "job_id": "arxiv_2612.29424v1",
@@ -1508,9 +1509,12 @@
             "abstract": "This paper examines the relationship between artificial intelligence and humanity through Max Tegmark’s Life 3.0: Being Human in the Age of Artificial Intelligence (2017). It considers Tegmark’s three stages of life—Life 1.0, Life 2.0 and Life 3.0—and explores how the development of machine intelligence may influence human creativity, employment, learning and social life. The discussion also addresses the importance of human values, including freedom, privacy, fairness, responsibility and safety, in the development and use of artificial intelligence. Using a qualitative interpretive reading of Tegmark’s book and the supporting materials listed in the source document, the paper considers both the opportunities and risks associated with increasingly advanced AI systems. It argues that artificial intelligence can support human development, improve efficiency and expand creative and professional possibilities. At the same time, concerns about employment, over-dependence, privacy and human control require careful attention. The paper concludes that AI should complement human abilities rather than replace human judgement, emotional experience and responsibility.",
             "url": "https://openalex.org/W7255200100",
             "pdf_url": "https://ijcrt.org/papers/IJCRTCE02008.pdf",
-            "status": "sent",
+            "status": "podcast_ready",
             "pulled_at": "2026-12-31T17:00:01Z",
-            "updated_at": "2026-12-31T17:00:01Z"
+            "updated_at": "2026-12-31T22:42:46Z",
+            "approved_at": "2026-12-31T22:42:22Z",
+            "notebook_url": "https://notebooklm.google.com/notebook/f89f00a6-56be-428a-9841-d3b4927c20f4",
+            "completed_at": "2026-12-31T22:42:46Z"
         }
     }
 }
