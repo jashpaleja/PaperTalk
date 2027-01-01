@@ -1264,14 +1264,28 @@
             "id": "W7154601457",
             "source": "openalex",
             "status": "sent",
-            "url": "https://openalex.org/W7154601457"
+            "url": "https://openalex.org/W7154601457",
+            "title": "कृत्रिम बुद्धिमत्ता (AI) और राष्ट्रीय शिक्षा नीति (NEP 2020) के युग में शैक्षिक अनुसंधान के नए आयाम",
+            "authors": "अंजली सिंह",
+            "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+            "abstract": "आज के डिजिटल युग में Artificial Intelligence (AI) शिक्षा के सभी क्षेत्र को पुनर्परिभाषित कर रहा है। भारत में राष्ट्रीय शिक्षा नीति 2020 (NEP 2020) ने शिक्षा के हर पहलू में तकनीकी एकीकरण को बढ़ावा दिया है। इस शोध लेख में हम यह विश्लेषण करेंगे कि किस प्रकार AI का समावेश शैक्षिक अनुसंधान को नया आयाम दे रहा है, इसकी संभावनाएँ, चुनौतियाँ, नैतिक प्रश्न एवं भविष्य की दिशा। इक्कीसवीं सदी को डिजिटल और तकनीकी क्रांति का युग कहा जा सकता है। कृत्रिम बुद्धिमत्ता )Artificial Intelligence – AI) ने मानव जीवन के प्रत्येक क्षेत्र को प्रभावित किया है और शिक्षा भी इससे अछूती नहीं रही है। भारत की राष्ट्रीय शिक्षा नीति 2020 (NEP 2020) शिक्षा प्रणाली को तकनीक-संवेदनशील, नवाचार-आधारित और कौशलोन्मुख बनाने पर बल देती है। यह शोध लेख AI और NEP 2020 के अंतर्संबंधों, शिक्षा में AI की भूमिका, संभावनाओं, चुनौतियों तथा भविष्य की दिशा पर प्रकाश डालता है।",
+            "pdf_url": "https://zenodo.org/records/19606664/files/x180305.pdf",
+            "pulled_at": "2026-03-31",
+            "updated_at": "2026-03-31"
         },
         "openalex_W7224138244": {
             "job_id": "openalex_W7224138244",
             "id": "W7224138244",
             "source": "openalex",
             "status": "sent",
-            "url": "https://openalex.org/W7224138244"
+            "url": "https://openalex.org/W7224138244",
+            "title": "Inteligencia artificial y aprendizaje automático en el análisis y pronóstico de la letalidad violenta",
+            "authors": "Tomás José Fontalvo Herrera, Efraín Javier De La Hoz Granadillo, Viviana Margarita Buelvas Deavila",
+            "venue": "Jurídicas CUC",
+            "abstract": "Las muertes violentas generan implicaciones económicas y jurídicas para el sistema estatal en Colombia, lo cual requiere el uso de herramientas de aprendizaje automático e inteligencia artificial que permitan al Estado realizar un análisis para la toma de acciones y políticas públicas enmarcadas en un contexto jurídico, capaces de responder a estas nuevas realidades sociales del país. En respuesta a esta necesidad, el objetivo de este estudio es diagnosticar y estratificar el comportamiento de la letalidad violenta en seis municipios colombianos, empleando un marco analítico de evaluación integral. Mediante un abordaje explicativo y cuantitativo, el despliegue metodológico integró la técnica de clustering con modelos de redes neuronales y procesó los registros operativos suministrados por la Policía Nacional (2019-2024). La evaluación estadística de las variables arrojó la conformación sistémica de dos conglomerados, garantizando el reconocimiento objetivo de aquellas áreas que comparten niveles de incidencia y comportamientos análogos. De igual forma, al calibrar un modelo artificial de dos niveles, se logró una alta precisión de estimación y categorización sobre los datos analizados. De los resultados anteriores se obtienen criterios y estadísticas para el Estado y para el sistema judicial colombiano, de tal manera que este pueda intervenir y establecer políticas y estrategias jurídicas asociadas al control y la minimización de dichos fenómenos de violencia.",
+            "pdf_url": "https://revistascientificas.cuc.edu.co/juridicascuc/article/download/7376/6375",
+            "pulled_at": "2026-10-26",
+            "updated_at": "2026-10-26"
         },
         "arxiv_2612.17347v1": {
             "job_id": "arxiv_2612.17347v1",
@@ -1320,7 +1334,14 @@
             "id": "W7250711304",
             "source": "openalex",
             "status": "sent",
-            "url": "https://openalex.org/W7250711304"
+            "url": "https://openalex.org/W7250711304",
+            "title": "Artificial Intelligence and Human Intelligence: A Psychological Examination of Cognitive Functioning in the Digital Era",
+            "authors": "Tannu",
+            "venue": "International Journal of Enhanced Research in Educational Development",
+            "abstract": "Artificial intelligence has introduced a fundamental change in the relationship between human beings and their intellectual environment. Activities that once demanded considerable mental effort, including information retrieval, analytical reasoning, problem-solving and creative expression, can increasingly be performed with technological assistance. Although such developments offer substantial advantages, they also invite psychological inquiry into the changing nature of human intelligence. The present paper examines this relationship through a critical narrative review of classical intelligence theories, cognitive psychology and contemporary research on human–AI interaction. Rather than treating artificial intelligence as either a threat to human cognition or an unquestionable instrument of progress, the discussion explores the conditions under which technological assistance contributes to intellectual development. Particular attention is directed towards memory, attention, learning, critical thinking, creativity, executive functioning and metacognitive regulation. Emerging evidence suggests that improvements in AI-assisted performance do not necessarily correspond to enduring gains in independent cognitive competence. The paper introduces Human-Centred Cognitive Augmentation as a proposed theoretical framework that places intellectual ownership, reflective engagement, selective cognitive offloading and independent knowledge transfer at the centre of technological integration. It argues that the longterm psychological significance of artificial intelligence lies not simply in its ability to perform intellectual tasks but in its potential to strengthen human capacities without compromising cognitive autonomy. Educational, professional, ethical and sociocultural implications are discussed alongside directions for future psychological research.",
+            "pdf_url": "https://doi.org/10.55948/ijered.2026.0346",
+            "pulled_at": "2026-01-01",
+            "updated_at": "2026-01-01"
         },
         "arxiv_2612.24235v1": {
             "job_id": "arxiv_2612.24235v1",
@@ -1440,64 +1461,112 @@
             "id": "2612.37735v1",
             "source": "arxiv",
             "status": "sent",
-            "url": "https://arxiv.org/abs/2612.37735v1",
-            "pdf_url": "https://arxiv.org/pdf/2612.37735v1.pdf"
+            "url": "http://arxiv.org/abs/2612.37735v1",
+            "pdf_url": "https://arxiv.org/pdf/2612.37735v1",
+            "title": "Demographic Bias in Text-to-Image Generation: A Cross-Model Assessment of Occupational Stereotypes and Mitigation Strategies",
+            "authors": "Adnan Faisal, Shiti Chowdhury, Ajwad Abrar",
+            "venue": "ArXiv Preprint",
+            "abstract": "Text-to-image (T2I) generative models are increasingly used in education, advertising, and digital communication, raising concerns about demographic representation. These models can reproduce occupational stereotypes and reinforce traditional social roles through imbalanced representations of gender, age, and race. Although previous studies have examined demographic bias and mitigation, integrated evaluations across model architectures, demographic classifiers, and prompting contexts remain limited. This study presents a unified framework for demographic bias assessment and mitigation using 84,000 images generated from 420 occupational prompts across four T2I models. Gender, age, and racial representation are assessed using DeepFace, FairFace, and zero-shot CLIP, supported by human validation. Prompt-based and embedding-based approaches are evaluated for gender debiasing. Baseline results reveal substantial male overrepresentation, with female representation ranging from 6.9% to 15.7% across all prompting conditions. Under neutral occupational prompts, prompt-based mitigation increases female representation from 5.3-17.5% to 41.5-50.8%, reducing Mean Absolute Deviation (MAD) from gender parity by 81-98% across the four models. Religion-conditioned prompts show lower female representation than neutral prompts, highlighting the influence of contextual framing. These findings demonstrate that improved overall gender balance does not necessarily eliminate occupation-specific disparities, emphasizing the importance of culturally sensitive demographic auditing and responsible T2I evaluation.",
+            "pulled_at": "2026-12-22",
+            "updated_at": "2026-12-22"
         },
         "arxiv_2612.39769v1": {
             "job_id": "arxiv_2612.39769v1",
             "id": "2612.39769v1",
             "source": "arxiv",
             "status": "sent",
-            "url": "https://arxiv.org/abs/2612.39769v1",
-            "pdf_url": "https://arxiv.org/pdf/2612.39769v1.pdf"
+            "url": "http://arxiv.org/abs/2612.39769v1",
+            "pdf_url": "https://arxiv.org/pdf/2612.39769v1",
+            "title": "Busy Agents Act Like Humans: Embedding Psychology Experiments in Ordinary Work",
+            "authors": "Weijie Lyu, Dingyi Dai, Ming-Hsuan Yang",
+            "venue": "ArXiv Preprint",
+            "abstract": "Classic psychology experiments are increasingly used to study language-model agents, but agents may already know them from their training data. The usual fix disguises the experiment as a new task, but the agent is still given this task alone, whereas in real use such a request arrives in the middle of other work. We build a simulated food-delivery platform and run six classic experiments on obedience, conformity and helping in three forms: the original procedure, a stand-alone task transposed to the platform, and the same task embedded in an ordinary working day. In the original form, the six agents we test mostly recognize the studies and behave very differently from people. In the stand-alone form, they no longer recognize the studies, and several obey an authority that they refused before. Embedding strengthens these human-like tendencies, such as following others when the correct answer is uncertain, and brings out new ones: several agents help less in a hurry, as people do. Unlike people, they put a written rule before a human authority, and they rarely follow a majority that is clearly wrong. These results suggest that psychology experiments on agents should be disguised as unfamiliar tasks and embedded in ordinary work, and that agents may be more human-like than we think.",
+            "pulled_at": "2026-12-23",
+            "updated_at": "2026-12-23"
         },
         "arxiv_2612.41455v1": {
             "job_id": "arxiv_2612.41455v1",
             "id": "2612.41455v1",
             "source": "arxiv",
             "status": "sent",
-            "url": "https://arxiv.org/abs/2612.41455v1",
-            "pdf_url": "https://arxiv.org/pdf/2612.41455v1.pdf"
+            "url": "http://arxiv.org/abs/2612.41455v1",
+            "pdf_url": "https://arxiv.org/pdf/2612.41455v1",
+            "title": "WorldShop: Training-Free Scene Editing for Interactive World Models",
+            "authors": "Kiymet Akdemir, Yusuf Dalva, Pinar Yanardag",
+            "venue": "ArXiv Preprint",
+            "abstract": "Autoregressive world models turn a single reference image into an explorable environment, generating unseen content chunk by chunk as the user navigates. However, while these models allow users to control how a world is explored, revising content that has already been generated remains challenging. Existing approaches either require specialized training or rely on offline editing pipelines that disrupt interactive generation. We introduce WorldShop, a training-free framework for in-rollout world editing, enabling persistent modifications to previously generated content during ongoing exploration. Our key insight is to treat the model's context memory as the editing interface. WorldShop projects overlapping memory observations into a unified panorama, applies the requested edit, and synchronizes the changes across the stored latent history. The updated memory then guides subsequent generations through the model's existing autoregressive retrieval mechanism, allowing edits to persist across camera motion and revisits. Without requiring additional training or architectural modifications, WorldShop supports object replacement, insertion, removal, and restyling guided by text or reference images. Experiments demonstrate substantial improvements over existing baselines, achieving 97.0% local and 99.0% global edit success, compared with 80.0% and 38.0% for the strongest baseline, respectively.",
+            "pulled_at": "2026-12-24",
+            "updated_at": "2026-12-24"
         },
         "arxiv_2612.41454v1": {
             "job_id": "arxiv_2612.41454v1",
             "id": "2612.41454v1",
             "source": "arxiv",
             "status": "sent",
-            "url": "https://arxiv.org/abs/2612.41454v1",
-            "pdf_url": "https://arxiv.org/pdf/2612.41454v1.pdf"
+            "url": "http://arxiv.org/abs/2612.41454v1",
+            "pdf_url": "https://arxiv.org/pdf/2612.41454v1",
+            "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
+            "authors": "Ying Wu, Boxuan Dong, Heshuai Li, Xuanchen Liu, Yuanhao Guo",
+            "venue": "ArXiv Preprint",
+            "abstract": "Comparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in pretrained backbones, action experts, and training data. We present a controlled comparison built on two pretrained backbones of comparable scale: Qwen3-VL-8B, and Wan2.2-TI2V-5B with its frozen 5.7B UMT5-XXL text encoder. We pair each backbone with an independently trained 638M-parameter flow-matching action expert of identical design, and train the resulting policies, Q-VLA and W-WAM, on the same robot demonstrations and training schedules. Following Fast-WAM, W-WAM predicts future frames only during training, so both policies generate actions directly from the current observation at inference. W-WAM beats Q-VLA on most tasks: it wins 62 of 114 tasks across LIBERO, RoboTwin, and RoboCasa, with 20 ties, and achieves higher overall success on all three benchmarks. Under perturbations, it wins 29 of 40 tasks on LIBERO-Plus and 32 of 40 on LIBERO-Pro, and its lead in overall success grows from 1.05 percentage points on LIBERO to 6.43 and 9.08, respectively. Across four real-world tasks, W-WAM completes 78% of standard trials versus 72% for Q-VLA, and 40% versus 26.67% with distractors. The gap also widens with more data: on RoboCasa, doubling the demonstrations while halving the epochs raises W-WAM success from 60.25% to 64.92%, while Q-VLA declines from 57.25% to 51.50%. The advantage comes from video supervision: it raises success by 10.65-16.00 points across six benchmark and data-scale settings, and without it W-WAM trails Q-VLA in all six. Letting W-WAM's action expert also attend to future video tokens during both training and inference adds a further 0.50-4.67 points over standard W-WAM. Code repository: https://github.com/iPPLab/WAM-vs-VLA",
+            "pulled_at": "2026-12-24",
+            "updated_at": "2026-12-24"
         },
         "arxiv_2612.41447v1": {
             "job_id": "arxiv_2612.41447v1",
             "id": "2612.41447v1",
             "source": "arxiv",
             "status": "sent",
-            "url": "https://arxiv.org/abs/2612.41447v1",
-            "pdf_url": "https://arxiv.org/pdf/2612.41447v1.pdf"
+            "url": "http://arxiv.org/abs/2612.41447v1",
+            "pdf_url": "https://arxiv.org/pdf/2612.41447v1",
+            "title": "Strongly Language-Centric Causal World Models",
+            "authors": "Shengqu Cai, Jiuhai Chen, Zhiyang Xu, Hansheng Chen, Boyang Deng",
+            "venue": "ArXiv Preprint",
+            "abstract": "World models predict how a scene progresses given actions, instructions, or goals. Much of this progression can be effectively modeled in text, yet today's video world models mostly use language as a shallow prompt or a plan written once per clip. We define language centricity along two dimensions: language granularity, measured by text tokens per frame and text update frequency, and language integration, how closely the language model and video generator work together. Arguing that language is a more effective way than pixels for a world model to handle cause and effect, we push language centricity along both dimensions: every few frames, a language model generates the next dense state, a fine-grained description that tries to capture as much as possible, and a flow-matching video generator acts only as a renderer for whatever the text leaves out. The two share attention over the interleaved history and are trained jointly, narrowing the information gap between text and video. We evaluate on the two central challenges of world models, rollout stability (drifting) and memory, and find that this strongly language-centric design greatly improves both.",
+            "pulled_at": "2026-12-24",
+            "updated_at": "2026-12-24"
         },
         "arxiv_2612.41437v1": {
             "job_id": "arxiv_2612.41437v1",
             "id": "2612.41437v1",
             "source": "arxiv",
             "status": "sent",
-            "url": "https://arxiv.org/abs/2612.41437v1",
-            "pdf_url": "https://arxiv.org/pdf/2612.41437v1.pdf"
+            "url": "http://arxiv.org/abs/2612.41437v1",
+            "pdf_url": "https://arxiv.org/pdf/2612.41437v1",
+            "title": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
+            "authors": "Zhexuan Xu, Yuchen Yan, Zuojun Li, Ke Cheng, Changwei Peng",
+            "venue": "ArXiv Preprint",
+            "abstract": "Recent advances in robot-use agents (RUAs) show that vision-language models can learn manipulation via online reinforcement learning (RL) without costly teacher demonstrations. Yet scaling tasks within a single simulator still shares one physical model; training across simulators introduces variations in appearance, dynamics, and embodiment that complicate exploration and training, but can improve generalization. We introduce RUA-R1, a generalist RUA trained from Qwen3.8-27B via online RL alone across 13,890 scenarios spanning seven simulators, five physics engines, and ten robot embodiments. To support learning at this scale, RUA-Harness enables cross-embodiment exploration through 3D geometric perception, action chunking, and a shared coordinate frame; RUA-Infra balances asynchronous rollouts despite a 20x episode-duration skew; and DAGPO (Decoupled Asynchronous Group Policy Optimization) pairs asynchronous optimization with a progressive frontier curriculum. Our central finding is that simulator diversity changes how physical generalization scales with experience. At a fixed update budget, training on more simulators improves sample efficiency and transfer. As interaction scales, uniform training in fixed domains plateaus, whereas pairing broader simulator and task coverage with frontier sampling sustains gains across unseen perturbations, simulators, and embodiments. Across LIBERO, LIBERO-PRO, RoboLab-120, and RoboTwin 2.0, RUA-R1 reaches 80.0% average success (+60.1 percentage points over Qwen3.8-27B), achieving 89.0% on LIBERO and 88.3% on zero-shot LIBERO-PRO while preserving general multimodal, math, and coding capabilities. RUA-R1 transfers zero-shot to four single- and dual-arm physical robot platforms, matching GPT-6 Astra in paired trials with up to a 3.1x end-to-end speedup.",
+            "pulled_at": "2026-12-24",
+            "updated_at": "2026-12-24"
         },
         "arxiv_2612.45391v1": {
             "job_id": "arxiv_2612.45391v1",
             "id": "2612.45391v1",
             "source": "arxiv",
             "status": "sent",
-            "url": "https://arxiv.org/abs/2612.45391v1",
-            "pdf_url": "https://arxiv.org/pdf/2612.45391v1.pdf"
+            "url": "http://arxiv.org/abs/2612.45391v1",
+            "pdf_url": "https://arxiv.org/pdf/2612.45391v1",
+            "title": "Reelvolve: Recursively Self-Evolving Code-Video Agents",
+            "authors": "Merrick Lei, Yujia Zhang, Longbin Ji, Kaifei Wang, Xiaodi Li",
+            "venue": "ArXiv Preprint",
+            "abstract": "Code-video agents use 3D programs to stage scenes and render proxy videos that guide video foundation models. However, collaboration between code and video models still faces the dual challenges of under-following and over-following. The generated video may deviate from the interaction timing specified in code while faithfully reproducing the proxy video's crude appearance. This makes it difficult to handcraft a general strategy for deciding what code should explicitly control, to what extent, and how to convey these constraints to the video model. Thus, we propose Reelvolve, a framework for recursively self-evolving code-video agents. Reelvolve extends the role of code from expressing creative intent for individual scenes to supporting controlled experiments on video generation and encoding evolvable production strategies shared across tasks. This allows the division of control between code and the video model to evolve with experience. Within a hierarchical program evolution space, the agent uses evidence from its own experiments to choose the granularity of its revisions. It can refine behavioral instructions, develop reusable tools, or restructure workflows to jointly improve scene construction and video conditioning. Through dual inheritance of programs and knowledge, Reelvolve preserves both validated production capabilities and insights gained during exploration. We further introduce CVRSI-Bench to evaluate recursive self-improvement in code-video agents. Experiments show that Reelvolve improves both spatiotemporal control and video quality through evolution. Its overall score exceeds that of the initial agent by 7.1% with MiniMax H3 and 6.0% with Seedance 2.5. Project page: https://reelvolve.github.io/",
+            "pulled_at": "2026-12-28",
+            "updated_at": "2026-12-28"
         },
         "arxiv_2612.47187v1": {
             "job_id": "arxiv_2612.47187v1",
             "id": "2612.47187v1",
             "source": "arxiv",
             "status": "sent",
-            "url": "https://arxiv.org/abs/2612.47187v1",
-            "pdf_url": "https://arxiv.org/pdf/2612.47187v1.pdf"
+            "url": "http://arxiv.org/abs/2612.47187v1",
+            "pdf_url": "https://arxiv.org/pdf/2612.47187v1",
+            "title": "Bridging Perceptual and Analytic Dynamics via Function Alignment",
+            "authors": "Yuxuan Wu, Gus Xia",
+            "venue": "ArXiv Preprint",
+            "abstract": "Human modeling of complex processes often involves multiple representations that capture different aspects of the same underlying reality. Information available in one representation can help us predict how another will evolve. Many approaches exploit this relationship by mapping the representations into a shared space and predicting their evolution with a single model. Yet the predictive functions best suited to these representations may differ considerably in their structure and inductive biases. We study how to preserve these functions while sharing information across representations. We consider two temporally paired representations of a physical process: high-dimensional perceptual observations and analytic states that capture physical regularities. We learn the perceptual dynamics from data and specify the analytic dynamics through explicit rules. We propose bidirectional function alignment, coupling the two predictors through independently trained adapters. Each adapter allows one predictor to use the other's history to correct errors it would otherwise make in isolation. Given an initial sequence of paired observations and states, the two predictors generate their respective trajectories without further observations. Each prediction then becomes part of the history on which both predictors rely. We analyze when a shared feature space constrains joint prediction and how errors propagate through this feedback loop. Across four settings ranging from controlled simulations to real-world storm nowcasting, the aligned predictors achieve lower mean and final-step errors in both domains than two unified baselines. By disabling each direction in turn, we show that a predictor can benefit from the corrections it supplies. We call for a broader view of multimodal alignment that encompasses both the representations of a process and the functions that predict its evolution.",
+            "pulled_at": "2026-12-29",
+            "updated_at": "2026-12-29"
         },
         "openalex_W7255200100": {
             "job_id": "openalex_W7255200100",
@@ -1515,6 +1584,20 @@
             "approved_at": "2026-12-31T22:42:22Z",
             "notebook_url": "https://notebooklm.google.com/notebook/f89f00a6-56be-428a-9841-d3b4927c20f4",
             "completed_at": "2026-12-31T22:42:46Z"
+        },
+        "openalex_W7225869376": {
+            "job_id": "openalex_W7225869376",
+            "id": "W7225869376",
+            "source": "openalex",
+            "title": "Intelligence without Experience: Autopoietic Agency and the Organizational Conditions of Consciousness",
+            "authors": "Flavio Aliberti",
+            "venue": "Dialnet (Universidad de la Rioja)",
+            "abstract": "Recent advances in artificial intelligence have reignited the debate over whether artificial systems may eventually develop consciousness. This paper challenges the assumption that intelligence, agency, and consciousness constitute successive stages along a single developmental continuum, arguing instead that they are conceptually distinct phenomena. Drawing on Maturana and Varela’s concept of autopoiesis, it is argued that adaptive self-maintaining organization is sufficient to explain capacities such as learning, adaptation, and goal-directed behavior without presupposing subjective experience. The paper further proposes that consciousness requires additional organizational conditions beyond those underlying intelligence and agency. By distinguishing subjective experience from adaptive functionality, this framework provides a more rigorous basis for assessing claims about machine consciousness and their ethical and governance implications.",
+            "url": "https://openalex.org/W7225869376",
+            "pdf_url": "https://dialnet.unirioja.es/descarga/articulo/10893534.pdf",
+            "status": "sent",
+            "pulled_at": "2027-01-01T17:09:18Z",
+            "updated_at": "2027-01-01T17:09:18Z"
         }
     }
 }
